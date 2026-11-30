@@ -27,6 +27,7 @@ These commands describe the initial setup. For this existing checkout, use `git 
 - Update experience, dates, CGPA, and project descriptions in `index.html`.
 - Resume links point to the supplied Google Drive file. Its public sharing settings control visitor access.
 - Contact uses the email and social profiles in the resume.
+- `profile-photo.jpg` is the profile photo retrieved from the public GitHub profile on 30 November 2026. Replace this file to update the portrait.
 - Fonts load from Google Fonts, with a local system-font fallback.
 - If moving to another domain, update the absolute `og:image` and canonical URLs in the HTML.
 
